@@ -187,9 +187,8 @@ export const Navbar: React.FC<NavbarProps> = ({
                 {t.appName}
               </span>
             </div>
-            <span className="text-xs text-emerald-400 font-semibold flex items-center gap-1.5 mt-0.5">
-              <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
-              <span>የዳሽቦርድ መግቢያ • {currentTime}</span>
+            <span className="text-xs text-slate-400 font-medium block mt-0.5 tabular-nums">
+              የዳሽቦርድ መግቢያ · {currentTime}
             </span>
           </div>
         </button>
@@ -276,7 +275,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                 <span className="truncate">{item.label}</span>
               </div>
               {item.badge !== undefined && item.badge > 0 && (
-                <span className="bg-red-500 text-white text-xs px-2 py-0.5 rounded-full font-bold ml-1 animate-pulse">
+                <span className="bg-red-500 text-white text-xs px-2 py-0.5 rounded-md font-mono font-bold ml-1 tabular-nums">
                   {item.badge}
                 </span>
               )}
@@ -393,7 +392,7 @@ export const Navbar: React.FC<NavbarProps> = ({
           className="flex items-center gap-2 text-left"
         >
           <div className="w-8 h-8 rounded-lg bg-gradient-to-br from-emerald-600 to-cyan-700 flex items-center justify-center">
-            <Radio className="w-4 h-4 text-white animate-pulse" />
+            <Radio className="w-4 h-4 text-white" />
           </div>
           <span className="font-extrabold text-sm bg-gradient-to-r from-emerald-400 to-amber-300 bg-clip-text text-transparent truncate">
             {t.appName}

@@ -597,25 +597,12 @@ export default function App() {
         </main>
 
         {/* Global Footer */}
-        <footer className="border-t border-slate-900 bg-slate-950 py-5 text-center text-xs text-slate-400">
-          <div className="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-3">
-            <div className="flex items-center gap-2">
-              <span className="w-2 h-2 rounded-full bg-emerald-500" />
-              <span className="text-slate-300 font-medium">
-                የመንገድ እና ትራንስፖርት ባለስልጣን | National Transport & Fleet Command
-              </span>
-              <span className="text-slate-400">© 2026 PWA Live</span>
-            </div>
-
-            <div className="flex items-center gap-4 text-slate-400 text-[11px]">
-              <span>ባጃጅ • ታክሲ • አውቶቡስ • ጭነት</span>
-              <span>•</span>
-              <span>ክፍያና ርክክብ</span>
-              <span>•</span>
-              <span>የቀጥታ ጂፒኤስ</span>
-              <span>•</span>
-              <span>8 ቋንቋዎች</span>
-            </div>
+        <footer className="border-t border-slate-900 bg-slate-950 py-4 text-xs text-slate-400">
+          <div className="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-2">
+            <span className="text-slate-300 font-medium">
+              የመንገድ እና ትራንስፖርት ባለስልጣን | National Transport & Fleet Command
+            </span>
+            <span className="text-slate-500">© 2026 National Transport Authority</span>
           </div>
         </footer>
       </div>
